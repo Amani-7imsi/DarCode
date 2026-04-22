@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>داركود - DARKOD | تصميم داخلي</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* تعريف خط Rayyan إذا كان ملف الخط موجوداً في مجلد موقعك */
+        @font-face {
+            font-family: 'Rayyan';
+            src: url('fonts/Rayyan.woff2') format('woff2'),
+                 url('fonts/Rayyan.woff') format('woff');
+            font-weight: bold;
+            font-style: normal;
+        }
+
+        :root {
+            --main-bg: #E7E3DB; 
+            --dark-color: #3D3935;
+            /* استخدام خط Rayyan كخيار أول و Almarai كخيار ثاني */
+            --title-font: 'Rayyan', 'Almarai', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body, html {
+            height: 100%;
+            background-color: var(--main-bg);
+            color: var(--dark-color);
+            overflow-x: hidden;
+        }
+
+        .split-container {
+            display: flex;
+            min-height: 100vh;
+            width: 100%;
+            flex-wrap: wrap;
+            flex-direction: row; 
+        }
+
+        .right-side {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            min-width: 50%;
+        }
+
+        .logo {
+            width: 100%;
+            max-width: 650px;
+            height: auto;
+            mix-blend-mode: multiply;
+            image-rendering: -webkit-optimize-contrast;
+            transition: transform 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .logo:hover {
+            transform: scale(1.05) rotate(1deg);
+        }
+
+        .left-side {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: flex-start;
+            padding: 80px;
+            min-width: 50%;
+        }
+
+        .content {
+            max-width: 550px;
+        }
+
+        /* تعديل خط العنوان هنا */
+        .content h1 {
+            font-family: var(--title-font);
+            font-size: 4rem; /* زيادة الحجم لإبراز جمال الخط */
+            line-height: 1.1;
+            margin-bottom: 30px;
+            font-weight: 800;
+        }
+
+        .content p {
+            font-size: 1.4rem;
+            line-height: 1.9;
+            margin-bottom: 45px;
+            opacity: 0.85;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 22px 65px;
+            background-color: var(--dark-color);
+            color: var(--main-bg);
+            text-decoration: none;
+            border-radius: 2px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            border: 2px solid var(--dark-color);
+            font-family: var(--title-font); /* جعل الزر متناسق مع العنوان */
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--dark-color);
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        @media (max-width: 992px) {
+            .split-container {
+                flex-direction: column;
+            }
+            .right-side, .left-side {
+                min-width: 100%;
+                text-align: center;
+                align-items: center;
+                padding: 40px 20px;
+            }
+            .logo {
+                max-width: 450px;
+            }
+            .content h1 {
+                font-size: 2.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="split-container">
+        
+        <div class="right-side">
+            <img src="logo.png" alt="DARKOD LOGO" class="logo">
+        </div>
+
+        <div class="left-side">
+            <div class="content">
+                <h1>حيث تتحول الأفكار إلى أماكن</h1>
+                <p>نحول رؤيتك إلى واقع أنيق، حيث تلتقي الجودة بالإبداع في كل زاوية.</p>
+                <a href="page2.html" class="btn">اكتشف أعمالنا</a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

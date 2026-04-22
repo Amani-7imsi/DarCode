@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قيد الإنشاء - DARKOD</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --main-bg: #E7E3DB; 
+            --dark-color: #3D3935;
+            --font-title: 'Almarai', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--main-bg);
+            color: var(--dark-color);
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            overflow-x: hidden;
+        }
+
+        /* رأس الصفحة الثابت */
+        header {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            background-color: var(--main-bg);
+            z-index: 1000;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1.5px solid var(--dark-color);
+        }
+
+        .mini-logo {
+            height: 80px;
+            mix-blend-mode: multiply;
+        }
+
+        /* حاوية التوسط الرئيسية */
+        .page-container {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 100px 20px;
+        }
+
+        /* حاوية تجمع الصورة والنص */
+        .content-flex {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 40px; /* المسافة بين الصورة والنص */
+            max-width: 1200px;
+        }
+
+        /* تنسيق الصورة من مجلد DARCODE */
+        .construction-img {
+            width: 350px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            border: 2px solid var(--dark-color);
+            animation: slideInRight 1s ease-out;
+        }
+
+        /* تنسيق النص */
+        .text-group {
+            text-align: right;
+            animation: slideInLeft 1s ease-out;
+        }
+
+        .status-title {
+            font-family: var(--font-title);
+            font-size: clamp(3rem, 7vw, 5.5rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 15px;
+        }
+
+        .sub-text {
+            font-size: 1.3rem;
+            opacity: 0.7;
+            font-weight: 600;
+        }
+
+        /* أنيميشن */
+        @keyframes slideInRight {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes slideInLeft {
+            from { opacity: 0; transform: translateX(-50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        /* التجاوب مع الجوال */
+        @media (max-width: 900px) {
+            .content-flex {
+                flex-direction: column;
+                text-align: center;
+                gap: 20px;
+            }
+            .text-group { text-align: center; }
+            .construction-img { width: 250px; }
+            header { padding: 10px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="right-section">
+            <a href="index.html">
+                <img src="logo.png" alt="DARKOD" class="mini-logo">
+            </a>
+        </div>
+        <div class="social-icons">
+            <a href="#" style="color: var(--dark-color); margin-left: 15px; opacity: 0.6;"><i class="fab fa-instagram"></i></a>
+            <a href="#" style="color: var(--dark-color); opacity: 0.6;"><i class="fab fa-twitter"></i></a>
+        </div>
+    </header>
+
+    <main class="page-container">
+        <div class="content-flex">
+            
+            <img src="PHOTO.AAAAAA.jpg" alt="قيد الإنشاء" class="construction-img">
+
+            <div class="text-group">
+                <h1 class="status-title">قيد الإنشاء</h1>
+                <p class="sub-text">مساحتك التصميمية القادمة تحت التطوير الآن..</p>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>

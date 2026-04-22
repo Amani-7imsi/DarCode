@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المخطط ثلاثي الأبعاد - DARKOD</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --main-bg: #E7E3DB; 
+            --dark-color: #3D3935;
+            --font-title: 'Almarai', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--main-bg);
+            color: var(--dark-color);
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-top: 180px; 
+            position: relative;
+            overflow-x: hidden;
+        }
+        
+        /* العلامة المائية */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100%;
+            height: 100%;
+            background-image: url('Gemini_Generated_Image_8z44ns8z44ns8z44.jpg'); 
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: 800px;
+            opacity: 0.04;
+            mix-blend-mode: multiply;
+            z-index: -1;
+        }
+
+        /* رأس الصفحة المثبت */
+        header {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            background-color: var(--main-bg);
+            z-index: 1000;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1.5px solid var(--dark-color);
+        }
+
+        .mini-logo {
+            height: 90px;
+            width: auto;
+            mix-blend-mode: multiply;
+        }
+
+        /* منطقة العرض ثلاثي الأبعاد */
+        .viewer-wrapper {
+            width: 95%;
+            max-width: 1300px;
+            margin: 0 auto 40px;
+            position: relative;
+        }
+
+        .iframe-container {
+            width: 100%;
+            height: 700px;
+            background: #fff;
+            border: 3.5px solid var(--dark-color);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.15);
+        }
+
+        .iframe-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .page-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .page-title {
+            font-family: var(--font-title);
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 5px;
+        }
+
+        .status-bar {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--dark-color);
+            color: var(--main-bg);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+
+        /* أزرار التحكم السفلية */
+        .footer-nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+
+        .action-btn {
+            padding: 15px 35px;
+            border: 2px solid var(--dark-color);
+            border-radius: 10px;
+            text-decoration: none;
+            color: var(--dark-color);
+            font-family: var(--font-title);
+            font-weight: 700;
+            transition: 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .action-btn:hover {
+            background-color: var(--dark-color);
+            color: var(--main-bg);
+            transform: translateY(-3px);
+        }
+
+        .back-btn { opacity: 0.7; }
+
+        /* التجاوب */
+        @media (max-width: 768px) {
+            header { padding: 10px 20px; }
+            .mini-logo { height: 60px; }
+            body { padding-top: 140px; }
+            .iframe-container { height: 450px; }
+            .page-title { font-size: 1.8rem; }
+            .footer-nav { flex-direction: column; align-items: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="right-section">
+            <a href="index.html">
+                <img src="logo.png" alt="DARKOD" class="mini-logo">
+            </a>
+        </div>
+        <div class="social-icons">
+            <a href="#" style="color: var(--dark-color); font-size: 1.5rem;"><i class="fas fa-cube"></i></a>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <h1 class="page-title">مخططك الذكي</h1>
+        <div class="status-bar">
+            <i class="fas fa-eye"></i>
+            <span>وضع المعاينة ثلاثية الأبعاد نشط الآن</span>
+        </div>
+    </div>
+
+    <div class="viewer-wrapper">
+        <div class="iframe-container">
+            <iframe 
+                src="https://share.roomplannerapp.com/all/project/69d0c2737463aaaf73453b1c?t=2KfZhNmF2LPYqtiu2K%2FZhSBhbWFfbnkg2LTYp9ix2YMg2KfZhNiq2LXZhdmK2YUuINi52LHYtiDZgdmKIDNEINmI2KrYudiv2YrZhCDZhdi5IEhvbWUgUGxhbm5lcg%3D%3D&lang=ar" 
+                allowfullscreen 
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+
+    <div class="footer-nav">
+        <a href="index.html" class="action-btn back-btn">
+            <i class="fas fa-home"></i> الرئيسية
+        </a>
+        <a href="furniture.html" class="action-btn">
+            <i class="fas fa-couch"></i> تعديل نمط الأثاث
+        </a>
+    </div>
+
+</body>
+</html>

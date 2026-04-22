@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عدد الغرف - DARKOD</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --main-bg: #E7E3DB; 
+            --dark-color: #3D3935;
+            --font-title: 'Almarai', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--main-bg);
+            color: var(--dark-color);
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding-top: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* رأس الصفحة المثبت */
+        header {
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            background-color: var(--main-bg);
+            z-index: 1000;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1.5px solid var(--dark-color);
+        }
+
+        .mini-logo {
+            height: 80px;
+            mix-blend-mode: multiply;
+        }
+
+        .page-title {
+            font-family: var(--font-title);
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+        }
+
+        .rooms-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            width: 90%;
+            max-width: 600px;
+        }
+
+        .room-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+            border: 2.5px solid var(--dark-color);
+            border-radius: 12px;
+            text-decoration: none;
+            color: var(--dark-color);
+            font-family: var(--font-title);
+            font-size: 1.3rem;
+            font-weight: 700;
+            transition: 0.3s;
+            background: transparent;
+        }
+
+        .room-btn:hover {
+            background-color: var(--dark-color);
+            color: var(--main-bg);
+            transform: scale(1.03);
+        }
+
+        .room-btn i {
+            margin-left: 15px;
+        }
+
+        /* الرابط الخاص المطلوب */
+        .special-btn {
+            border-color: #3D3935;
+        }
+
+        @media (max-width: 600px) {
+            .rooms-grid { grid-template-columns: 1fr; }
+            body { padding-top: 150px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="right-section">
+            <a href="index.html">
+                <img src="logo.png" alt="DARKOD" class="mini-logo">
+            </a>
+        </div>
+    </header>
+
+    <h1 class="page-title">كم عدد الغرف؟</h1>
+
+    <div class="rooms-grid">
+        <a href="work.html" class="room-btn">
+            <i></i> من 2 إلى 3 غرف
+        </a>
+        
+        <a href="furniture.html" class="room-btn">
+            <i></i> من 4 إلى 5 غرف
+        </a>
+
+        <a href="furniture.html" class="room-btn special-btn">
+            <i></i> من 6 إلى 7 غرف
+        </a>
+
+        <a href="work.html" class="room-btn">
+            <i></i> انقر للمزيد...
+        </a>
+    </div>
+
+</body>
+</html>
